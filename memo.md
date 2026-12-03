@@ -7,4 +7,8 @@
 関数3 名前: format_schedule 受け取るもの: 予定1件 返すもの: 09:00-18:00 研修 @オ
 ンライン の形の文字列 役割: 予定1件を表示用の文字列にする
 
-
+##　第3回　午前
+1ページ開いた時の往復の数（およそ）：309 回
+curl -I の1行目: HTTP/1.1 200
+無いページの1行目: HTTP/1.1 404
+API の full_name: Yuka-Kurosawa/reskilling-practice- pushed_at: 2026-12-03T01:25:00Z
